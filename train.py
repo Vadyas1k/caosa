@@ -11,4 +11,4 @@ for epoch in range(10):
         optimizer.zero_grad()
         loss = criterion(model(x), y)
         loss.backward()
-        optimizer.step())
+        optimizer.step()
